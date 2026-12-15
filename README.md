@@ -1,6 +1,9 @@
 Scott Wirthlin
+
 December 15, 2026
+
 CS 360: Mobile Architecture and Programming
+
 Inventory Tracker (Option 1)
 
 Inventory Tracker is a native Android app for tracking the stock in a construction company's warehouse and yard. Users create an account, log in and manage 
